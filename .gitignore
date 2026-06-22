@@ -1,0 +1,23 @@
+## Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Beat Saber local overrides
+plugin/*.csproj.user
+
+## App data (local)
+*.log
+
+## Python
+python/.venv/
+__pycache__/
+
+## Native
+native/build/
+
+## OS
+Thumbs.db
+.DS_Store
